@@ -1,7 +1,7 @@
-import type { TFeedState } from '@utils-types';
+import type { TOrdersData } from '@utils-types';
 
 export type FeedInfoUIProps = {
-  feed: TFeedState;
+  feed: TOrdersData;
   readyOrders: number[];
   pendingOrders: number[];
 };

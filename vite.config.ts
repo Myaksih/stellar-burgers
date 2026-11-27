@@ -31,12 +31,12 @@ export default defineConfig(({ mode }) => {
       enabledMode: ['development'],
       esmExport: true
     }), tsconfigPaths()],
-    base: '',
+    base: '/',
     css: {
       modules: { generateScopedName }
     },
     define: {
-      'process.env.BURGER_API_URL': JSON.stringify(env.BURGER_API_URL ?? '')
+      'process.env.BURGER_API_URL': JSON.stringify(env.BURGER_API_URL || 'https://norma.education-services.ru/api')
     },
     server: {
       open: true
