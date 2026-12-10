@@ -1,0 +1,31 @@
+{
+  "success": true,
+  "data": [
+    {
+      "_id": "bun",
+      "name": "Лунная булка",
+      "type": "bun",
+      "price": 30,
+      "proteins": 5,
+      "fat": 6,
+      "carbohydrates": 7,
+      "calories": 101,
+      "image": "/favicon.ico",
+      "image_large": "/favicon.ico",
+      "image_mobile": "/favicon.ico"
+    },
+    {
+      "_id": "main",
+      "name": "Марсианская начинка",
+      "type": "main",
+      "price": 45,
+      "proteins": 5,
+      "fat": 6,
+      "carbohydrates": 7,
+      "calories": 248,
+      "image": "/favicon.ico",
+      "image_large": "/favicon.ico",
+      "image_mobile": "/favicon.ico"
+    }
+  ]
+}
