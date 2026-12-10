@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "name": "Лунный бургер",
+  "order": {
+    "number": 42819,
+    "_id": "test-order",
+    "name": "Лунный бургер",
+    "status": "done",
+    "ingredients": ["bun", "main", "bun"],
+    "createdAt": "2026-01-01T10:00:00Z",
+    "updatedAt": "2026-01-01T10:00:00Z"
+  }
+}

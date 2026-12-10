@@ -22,7 +22,10 @@
     "test:storybook": "test-storybook",
     "storybook:test": "start-server-and-test storybook http://localhost:6006 test-storybook",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "cypress:start": "vite --host 127.0.0.1 --port 4174 --strictPort --no-open",
+    "cypress:run": "start-server-and-test cypress:start http://127.0.0.1:4174 \"cypress run\"",
+    "test:coverage": "jest --coverage --runInBand"
   },
   "dependencies": {
     "@babel/runtime": "^7.28.4",
@@ -56,6 +59,7 @@
     "@vitejs/plugin-react": "^5.0.3",
     "baseline-browser-mapping": "^2.11.19",
     "commitizen": "^4.3.1",
+    "cypress": "^16.5.1",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^9.36.0",
     "eslint-config-prettier": "^10.1.8",
@@ -76,6 +80,7 @@
     "lint-staged": "^16.2.3",
     "playwright": "latest",
     "prettier": "^3.6.2",
+    "start-server-and-test": "^3.0.13",
     "storybook": "^10.5.9",
     "stylelint": "^16.24.0",
     "stylelint-config-standard": "^39.0.0",

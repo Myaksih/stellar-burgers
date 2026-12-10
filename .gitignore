@@ -33,3 +33,7 @@ test-results
 .env
 .env.local
 .env.*.local
+
+coverage/
+cypress/screenshots/
+cypress/videos/
